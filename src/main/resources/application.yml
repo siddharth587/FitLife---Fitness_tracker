@@ -2,6 +2,9 @@ spring:
   application:
     name: Fitness_Tracker-Monolith-Architecture
 
+  config:
+    import: optional:file:.env[.properties]
+
   datasource:
     url: ${DB_URL}
     username: ${DB_USERNAME}
@@ -18,5 +21,4 @@ spring:
 
 logging:
   level:
-    org:
-      hibernate: DEBUG
+    org.hibernate.SQL: DEBUG

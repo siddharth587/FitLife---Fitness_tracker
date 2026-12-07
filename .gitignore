@@ -1,9 +1,19 @@
-.env
-HELP.md
+# Docker / build artifacts
+app.jar
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
 target/
-.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+
+# Secrets / environment files
+.env
+.env.*
+*.env
+application-local.yml
+application-local.properties
+
+HELP.md
 
 ### STS ###
 .apt_generated
@@ -19,6 +29,7 @@ target/
 *.iws
 *.iml
 *.ipr
+out/
 
 ### NetBeans ###
 /nbproject/private/
@@ -32,3 +43,12 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs ###
+*.log
+logs/
+
+### OS files ###
+.DS_Store
+Thumbs.db
+Desktop.ini
